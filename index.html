@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Todo List</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="background">
+    <div class="todo-card">
+      <h1 class="todo-title">My Todo List</h1>
+      
+      <div class="todo-form">
+        <input type="text" id="todo-input" class="input-todo" placeholder="Add a new task...">
+        <input type="date" id="date-input" class="input-date">
+        <button id="add-btn" class="btn-add">+</button>
+      </div>
+
+      <div class="todo-actions">
+        <select id="filter" class="filter-select">
+          <option value="all">Show All</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+        <button id="delete-all-btn" class="btn-delete-all">Clear All</button>
+      </div>
+
+      <div class="todo-table-wrapper">
+        <table class="todo-table">
+          <thead>
+            <tr>
+              <th>TASK</th>
+              <th>DUE DATE</th>
+              <th>STATUS</th>
+              <th>ACTIONS</th>
+            </tr>
+          </thead>
+          <tbody id="todo-list">
+            <tr class="no-task-row"><td colspan="4">No task found</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

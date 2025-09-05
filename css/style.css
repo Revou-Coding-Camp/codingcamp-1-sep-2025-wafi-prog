@@ -1,0 +1,126 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.todo-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  padding: 32px;
+  min-width: 420px;
+  max-width: 520px;
+  width: 100%;
+}
+
+.todo-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+.todo-form {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.input-todo, .input-date {
+  background: #f4f4f4;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  flex: 1;
+  transition: all 0.3s ease;
+}
+
+.input-date {
+  max-width: 150px;
+}
+
+.input-todo:focus, .input-date:focus {
+  border-color: #667eea;
+  background: #fff;
+  outline: none;
+}
+
+.btn-add {
+  background: #667eea;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  width: 42px;
+  height: 42px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-add:hover {
+  background: #764ba2;
+}
+
+.todo-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.filter-select {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-delete-all {
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-delete-all:hover {
+  background: #cc0000;
+}
+
+.todo-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.todo-table th, .todo-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.todo-table th {
+  background: #f4f4f4;
+  font-weight: 600;
+}
+
+.todo-table tbody tr.completed td {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.no-task-row td {
+  text-align: center;
+  color: #667eea;
+  font-weight: 500;
+}
